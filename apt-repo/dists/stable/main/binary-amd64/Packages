@@ -525,3 +525,20 @@ SHA512: 23d23c685980d6662bcf54dc20d251e13f0bce51d977efc09d5b81bf662efe17c1572c27
 Homepage: https://dragonflydb.io
 Description: A fast in-memory store that is fully compatible with Redis™* and Memcached.
 
+Package: dragonfly
+Architecture: amd64
+Version: 2.2.0
+Priority: optional
+Section: database
+Maintainer: DragonflyDB authors  <dragonfly@dragonflydb.io>
+Installed-Size: 36654
+Depends: libc6, openssl, adduser, zstd
+Filename: pool/main/dragonfly_2.2.0_amd64.deb
+Size: 15251268
+MD5sum: bd12516012b21ce113e4766688beb81e
+SHA1: b12f3b5f277514afb2ca8b49fef34818b255d1d8
+SHA256: 3715e6d112b9c1acda031be53f493659a0efcb639209b7a78f96252f928ffaef
+SHA512: f69c714aaaea9ec297f6c6c068f011ed606b69b9d6be61fe5d594c3e12fbaab35de8dd1a9e74cb9ec2b3012224a2c9e0e5d468ba292d6858e2dfc4013a5d72f8
+Homepage: https://dragonflydb.io
+Description: A fast in-memory store that is fully compatible with Redis™* and Memcached.
+
