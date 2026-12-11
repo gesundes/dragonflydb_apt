@@ -2,31 +2,31 @@ Acquire-By-Hash: yes
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Thu, 10 Dec 2026 21:57:11 +0000
+Date: Fri, 11 Dec 2026 22:51:26 +0000
 Description: DragonflyDB APT Repository - Unofficial mirror
 Label: dragonflydb
 Origin: DragonflyDB APT Repository
 Suite: stable
 MD5Sum:
- d15a8e0f521db79fb6589a628dfe05dd              248 Release
+ 6a94692c91a2211bf3097de5c1f675c1              248 Release
  e39f1c56883d3cd75447bb6e1c2ad506            22324 main/binary-amd64/Packages
  d34cb5fc54c7f88afcddbbd05bb2b9ba             6252 main/binary-amd64/Packages.gz
  e2ef288e4b313407748e6b2d1e741079            22324 main/binary-arm64/Packages
  5973eda4eb86ead1b1ff37e930fd6a43             6267 main/binary-arm64/Packages.gz
 SHA1:
- 818c5cfc0fe8f00fab40eda69e09cf5d21b8d50c              248 Release
+ 4bdec2daf2c3c78da8025808c00b86285a73892e              248 Release
  705acf87b7239da0ae951f709df390182b9be8c1            22324 main/binary-amd64/Packages
  1dcd4ea3e1ab61a9f268dcf1cf6beac4947d423a             6252 main/binary-amd64/Packages.gz
  fd666117193ef79c770fb9f389ae61043930044f            22324 main/binary-arm64/Packages
  ec9f92c471c7234834d80887f46b45c2703d7e37             6267 main/binary-arm64/Packages.gz
 SHA256:
- ee2aaa934791af48fe6082415f6803eb74323c2ba1b2053dda63f23802261444              248 Release
+ d4d332821a8fac6025ac09da0e05c149513201a2fa5f813edb80abdfb646f1d5              248 Release
  554cec574d96938addc8ba01c4cbe9b4de823bc6b7e98fe2f991ef4defa9e6a3            22324 main/binary-amd64/Packages
  d90fdb24444b4a09c5a4bdcc4cd6c125a22402959793d5d042125645163c840a             6252 main/binary-amd64/Packages.gz
  719f4ba11477da816be6633efaaa96e21d04caec7adcf2eef3941cf6f0b89699            22324 main/binary-arm64/Packages
  e7c0bc0530b9fd0dc86a756308818eb1151beb1039ad1769e753476ed676f102             6267 main/binary-arm64/Packages.gz
 SHA512:
- 3706d0a3c7b2d293c2be02549499c0c499576cc47b461eccd50cc47d9941c385137ff0525d98ba70abb024bcbd26543aaadad0f8f4b7f84cb921a6fe358ef442              248 Release
+ d5e2f3a1b2ba4f8d9842ada1bbb5be11edd405a7082f11b56db08a807553757ff1f42d789b20ecd35209e81111151457cb7cb34960339cdb234fd5e00677b4fb              248 Release
  b606121a7dcc6fc35b789d134d3c38b3b327389ffe9f746b06005ff5bfa42dbb1c4b2ce5ae9916315da36527f7b286758c0e392694e71aa2ea7398f43d4ece87            22324 main/binary-amd64/Packages
  5f7579c9e2a6d2e48a68519c4c72d894f2e4ec3d7568430b095613331c5814571ac454f388a2785c8f5775a17eeead99ded9e0eef6f730d266a0a5c6ed4b4270             6252 main/binary-amd64/Packages.gz
  f02633d47129c5357d8159910ccc9acc47dc767c63fe311ee30a2b2d543d91bc25d9a7c2c7492010a9602772f0adcf8fb46fe0e0e1862569dce6aaeae989a223            22324 main/binary-arm64/Packages
