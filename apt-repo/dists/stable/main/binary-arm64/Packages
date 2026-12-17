@@ -510,6 +510,23 @@ Description: A fast in-memory store that is fully compatible with Redis™* and 
 
 Package: dragonfly
 Architecture: arm64
+Version: 2.0.9
+Priority: optional
+Section: database
+Maintainer: DragonflyDB authors  <dragonfly@dragonflydb.io>
+Installed-Size: 32033
+Depends: libc6, openssl, adduser, zstd
+Filename: pool/main/dragonfly_2.0.9_arm64.deb
+Size: 13649988
+MD5sum: 1fcc7b5e0f28df5a40473900e0ac90d2
+SHA1: 5dcd285fd615e263d048617de21f0b6433304d23
+SHA256: 7d6156ba76a15cef4b4c26e679fd335d1e233663c46491b57c4fc8257b219634
+SHA512: b2179944f2744fcf0b247e37d650f30b15e1ac5412535ad54ff33f8ab365500b1a6854d637120566a8f3a8d912f7910efbb65b9fc9dff146a2a5bfd8879c198a
+Homepage: https://dragonflydb.io
+Description: A fast in-memory store that is fully compatible with Redis™* and Memcached.
+
+Package: dragonfly
+Architecture: arm64
 Version: 2.1
 Priority: optional
 Section: database
@@ -539,6 +556,23 @@ MD5sum: 1aa9c842e1730f4269780716b77c7c9b
 SHA1: d55e72ea171adc7458be9e177586163ff3533eb9
 SHA256: c3f24ba2a7cecf9c7c4c143d2d15806afac8e83545630069d36a31a5d5f825d2
 SHA512: 11dc64b1abb8512c3dee937075b8094d8eff83b79efaabf6db43fed7b463deabf6dd4ce0c0fc40a4d6613004e5d9182469815da320b2d035257dd66656c4bcdd
+Homepage: https://dragonflydb.io
+Description: A fast in-memory store that is fully compatible with Redis™* and Memcached.
+
+Package: dragonfly
+Architecture: arm64
+Version: 2.2.1
+Priority: optional
+Section: database
+Maintainer: DragonflyDB authors  <dragonfly@dragonflydb.io>
+Installed-Size: 32875
+Depends: libc6, openssl, adduser, zstd
+Filename: pool/main/dragonfly_2.2.1_arm64.deb
+Size: 14112648
+MD5sum: fb8066bb6dad644aa374ab37a5a59650
+SHA1: 47a26dfe674d3383d3928d08a9a7138fb149f85c
+SHA256: beb7a24e1ef15a80768d3f2d793ffe4b0773161caa1e5c508a0f92ce44b2b51d
+SHA512: 1bc6d33de2edc21d923c078ea558bff52a8a144281340b1e2446d2433abf863409b8fbc5109a1dcc8bdf5b27cb5a665b30c3c90fdef8987aa07f53ff772b48b9
 Homepage: https://dragonflydb.io
 Description: A fast in-memory store that is fully compatible with Redis™* and Memcached.
 
