@@ -5,48 +5,48 @@ Acquire-By-Hash: yes
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Fri, 18 Dec 2026 11:58:34 +0000
+Date: Sat, 19 Dec 2026 11:28:59 +0000
 Description: DragonflyDB APT Repository - Unofficial mirror
 Label: dragonflydb
 Origin: DragonflyDB APT Repository
 Suite: stable
 MD5Sum:
- 45a4b50a270ceb80cde31796440b554c              248 Release
+ 9faae00a3786eba29aded18686abb0d4              248 Release
  e4a721bfab9b116c2f85fb0a0e82a68e            23716 main/binary-amd64/Packages
  56ec9b2b0c51bf60bf02037491d5ff14             6619 main/binary-amd64/Packages.gz
  c34994ddcd2f9a557350784653e1dee7            23716 main/binary-arm64/Packages
  73283e0b3f1f028fd5e455a2644db781             6634 main/binary-arm64/Packages.gz
 SHA1:
- e633e43a0113912ff2e0b5bb5391ffdf8711eeb6              248 Release
+ fd7f18fc5df76eb825b9f297b72bfafe146a9c1f              248 Release
  cd6a4068b2fa873c36421cd0fb3331d3c9a41c0d            23716 main/binary-amd64/Packages
  be8f39bc88c79887c68a563a369c1b9d8000873a             6619 main/binary-amd64/Packages.gz
  ac9b86e2b0e3af6080d16e17ae69ae83ae2f680f            23716 main/binary-arm64/Packages
  a5e2d84eaa114ac59d43180f33d540a80ab2a5a9             6634 main/binary-arm64/Packages.gz
 SHA256:
- 6e87b37f66ce1bc60075bc31807547de76f5e47f6b706173df7be69eedbd2bba              248 Release
+ 426ccb9f1643d53cada47b0a180255e7dec48a0a55f5639938755f6a9b267af9              248 Release
  8b09b1ec31daaaa50bd5076fd54292867833310f2e84ea07b0e8db020a3416bc            23716 main/binary-amd64/Packages
  dd99a8750bf1bca514be119c6b7b78cf482b8dbadd6eee621ba698462f5249b9             6619 main/binary-amd64/Packages.gz
  04c4871e315a06f007c39b5be5ef15240bd9a1502f22d4b3fd09d5eec8be4813            23716 main/binary-arm64/Packages
  cb87b33f278b3a4635dd432d05333f7de335bf2b46910d381fb4bb570ca6faf0             6634 main/binary-arm64/Packages.gz
 SHA512:
- f8e752dee55320aaf30b107750f7d5be0fa0a6b3ed7acb035cf3f0b4766b9c18fc9d8edc2ee98674bc598bb473725783689d5f9eeb576d3aea14a4af862f5d53              248 Release
+ 8546e8825a94cc16e5d05283c8ff50dcde7acb32022d417c290b451b7b6ef9484c037d2d6d7886fd79f503173f7db60fff554c6c51696320611881abcbc63263              248 Release
  0f707efdf2f585b5456d1d9229c93d9233db617f371ea4bd6ee30a0df39ddd61bff4af3d1a77e759114b71f0c7c626cf5807177fc854e51d8f2d8d825b969d08            23716 main/binary-amd64/Packages
  9ff275b876e6b51ded08ad4dcb08579b8209b673e2d180cdf40eb8f484cc2ecde8874a2300399c53b4795cd1b65ad535058a128610acd725422f4e840af2291a             6619 main/binary-amd64/Packages.gz
  04293b5a8f79c219af6d2186b42abdf27fbbfc17e661b93870ea2bfd9aa0fe0c271f67297161520709b178a9cee2717839cfb10dc03bb476c59c23429c0a845f            23716 main/binary-arm64/Packages
  e15a1cd17996dff27dbe6123a8efdde35098707ee756fcfb1ec33b9bcaccb4eb528febf6b0cdd53f6386ca5aa27af29f4e2171b9897d9964aff7cc83675c9fd6             6634 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEkevwvzKy+OLMX2XZKtCRK14JOS4FAmslH+sACgkQKtCRK14J
-OS7oDhAAnTg4W9qjx9SLHwR4c/ECHrChcXDlc100tv5a/q2BLTWmdLaY421ch/9E
-ZISXtNuZJHjTLDAP8Cr+bzdEo4NdGq7qO6i/Ob3PdoqkW3AjbgEU2jHUPk3a9aqS
-Q9LzDyGyK2BdRedsliEB2ubuAdeuumsgb5mCFZsum9C+RgkFEqEKGYBV9MyFyydP
-9LGraCrUDW95MeqOiAJCMwM+p+Vvd3gU6+8FdilVUCQGF+H9ASyGcGjHcdNjU2k1
-LWZPbgwUVX+5te4DmrQrCDoWVU1CdyYEvh+kAHHXm7hzqvlqRsuiZ7HwbNDd8TZW
-Qv0CFjhvV+bJBGSGFhC+KIppjvZnUB5r8Hw1liGy83vAejX8ic8ubA4h/9xV3AkB
-ChpSGjwZm5CyEFzSlh3WzLK4K8y5zyCpC57AuRMSKmEvOHOTOQtwBMKzPm/wO5Nd
-he17niF/9gIDc/kx7n8L+sXEHgPNnasj1CE5/59aIiRajFZbgVxOJoBOtstNSqvZ
-qKtGGCyZOWRtW+1pTFJ69L2uUAlbvyL0L1Iicl0dSXHnkVpSrDudUsk8/yVkTun8
-Pq6mY7JzMS5EbAql+0TWT0Qsmzg8JOsL4c//SBPR8qsUgFgaIB26Pmp2BauuKAAJ
-L3oFJlBNp/bHjWU4zdGseUi6VrHOiB5P8Zb1VjBskrjqDYPfY/Q=
-=sFX6
+iQIzBAEBCgAdFiEEkevwvzKy+OLMX2XZKtCRK14JOS4FAmsmanwACgkQKtCRK14J
+OS5YLxAApbmyPFV1Ege0TtgDGgV7NmzjUVx/nuZIYpzLCgDIM1VqVUL5qDvx0r24
+/wdGDOFutxuKMtcp4JK7taehBOA0XkI0wVkvXsZu77WzEQVb2kNbLZqCfy+bij+b
+Z9oiTnFK4zQ12/m0l4DWTAzORN+oCHjXCt8BeOgKHtnHcwZZeLQllu8GwlQPiVKd
+rCEN8VuLMrEq2mjZzHBjseLWsjajVRObBEIxsVAgizfE9ngTU9fK+cQRlXef4M0K
+ksTEfiad8ogCFz7gpUlm24oFlgFBo5mqGvPrMMaHS9slOaMMujFSW3Qx+/Sd5C2Q
+3Znu//DfJ3BxbBa/VJ6IkAtpyowH7HNwwxb1SCvNaII0G//eSjQMFwRIX1elkGwd
+obo4VNY/yXq7t6PFbIxpVOYKEnFJpbfu8oYd/AE8fZpv0hXCPKHEW+IKy+nVYL2a
+tcFp+K8+RNPtm9RNfBvvHwYaLY2B3qDkuDA+qFoPZGffhxnIlxJG0kIP+HWp9AuX
+Pn+o+0wBUxMdBNRBqrVdr1VNVmp/N82g2SoYuU/9R/A01Va8uJTlXTggm5k+qE5R
+ECNMsanOk+uN7phaLNBFUjUUgIsEaoSu+CrGugf3+L5STmVrI3x89thEY+ITvvaw
+YZUYccgy1g75m6+IByUsoI1oC8H7ULgyWIUoM78MjyuUhmETiC4=
+=ENqe
 -----END PGP SIGNATURE-----
